@@ -7,7 +7,7 @@ import 'app_theme.dart';
 import 'helpers.dart';
 
 // Ganti dengan nomor WhatsApp penjual (format 62...)
-const String kSellerWhatsApp = '628152817095';
+const String kSellerWhatsApp = '62812817095';
 
 String normalizePhone(String input) {
   var d = input.replaceAll(RegExp(r'[^0-9]'), '');
